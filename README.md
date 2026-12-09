@@ -22,6 +22,47 @@
 
 </div>
 
+
+<table>
+<tr>
+<td width="38%" align="center">
+
+```text
+       .----.
+      / .--. \
+     / /    \ \
+    | | DRAX | |
+    | | 369  | |
+     \ \    / /
+      '----'
+    /  /  \  \
+   /__/    \__\
+```
+
+</td>
+<td width="62%">
+
+### `DRAX369@github`
+
+```yaml
+Name:       Dhanush Madival
+Alias:      DRAX369
+Role:       AI/ML Student & Developer
+College:    BMSIT, Bengaluru
+Year:       3rd Year
+Focus:
+  - Artificial Intelligence
+  - Machine Learning
+  - Computer Vision
+  - NLP & LLM Applications
+Currently:  Building intelligent systems
+```
+
+</td>
+</tr>
+</table>
+
+
 ---
 
 ## `whoami`
