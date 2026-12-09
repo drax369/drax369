@@ -1,0 +1,123 @@
+ <div align="center">
+
+# DRAX369
+
+### AI/ML Engineer · Developer · Builder
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=3FB950&center=true&vCenter=true&width=650&lines=Building+intelligent+systems;Turning+ideas+into+working+products;Exploring+AI%2C+ML+%26+Computer+Vision;Learning+by+building+and+experimenting" alt="Typing introduction" />
+
+[![GitHub](https://img.shields.io/badge/GitHub-DRAX369-161B22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/drax369)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/dhanush-madival-2286aa3b5/)
+[![Profile Views](https://komarev.com/ghpvc/?username=drax369&style=for-the-badge&color=3FB950)](https://github.com/drax369)
+
+</div>
+
+---
+
+## `whoami`
+
+I'm **Dhanush Madival**, an undergraduate AI & Machine Learning engineering student who enjoys building practical software and experimenting with intelligent systems.
+
+- 🎓 B.E. in Artificial Intelligence & Machine Learning — BMSIT, Bengaluru.
+- 🤖 Interested in Machine Learning, Computer Vision, NLP and LLM applications.
+- 🛠️ I enjoy taking ideas from experimentation to working applications.
+- 🧠 Currently exploring AI-powered systems, document intelligence and applied computer vision.
+- 🚀 Always learning, building and participating in hackathons.
+
+> **My approach:** Build things that solve real problems. Understand the technology behind them. Keep improving.
+
+---
+
+## `tech_stack`
+
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+**AI / Machine Learning**
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![YOLO](https://img.shields.io/badge/YOLO-111F68?style=flat-square&logo=ultralytics&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![OpenAI](https://img.shields.io/badge/LLM_Applications-412991?style=flat-square&logo=openai&logoColor=white)
+
+**Development & Tools**
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+
+---
+
+## `featured_projects`
+
+### 🔐 [TrustNet 2.0](https://github.com/drax369/TrustNet1.0)
+**AI-powered document fraud detection and identity verification**
+
+A document intelligence system combining multiple verification layers to identify suspicious documents and support identity verification.
+
+`FastAPI` `PyTorch` `GraphSAGE` `React` `Ollama`
+
+### 🌐 [AI MisInfo Detector](https://github.com/drax369/AI-MisInfo-Detector)
+**Multilingual misinformation detection and claim verification**
+
+An AI-powered claim verification project combining language understanding and web research, with support for 10 Indian languages.
+
+`Gemini` `SerpAPI` `MongoDB` `React` `Node.js`
+
+### ☀️ [SolarPanelProject](https://github.com/drax369/SolarPanelProject)
+**Computer vision for rooftop solar detection**
+
+An object-detection project exploring rooftop solar identification, area estimation and suitability screening.
+
+`Python` `YOLOv8` `Computer Vision`
+
+### 🎞️ [AutoDeck AI](https://github.com/drax369/autodeck-ai)
+**Machine learning-powered presentation classification**
+
+A machine learning application that classifies PowerPoint presentations using a trained classification model.
+
+`Python` `Scikit-learn` `Random Forest` `Gradio`
+
+[🚀 Try AutoDeck AI](https://huggingface.co/spaces/Drax369/autodeck-ai)
+
+---
+
+## `github_activity`
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=drax369&show_icons=true&hide_border=true&bg_color=0D1117&title_color=3FB950&icon_color=A371F7&text_color=E6EDF3&rank_icon=github" alt="GitHub statistics" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=drax369&layout=compact&hide_border=true&bg_color=0D1117&title_color=3FB950&text_color=E6EDF3" alt="Most used languages" />
+
+<img src="https://streak-stats.demolab.com?user=drax369&theme=github-dark-blue&hide_border=true&background=0D1117&ring=3FB950&fire=A371F7&currStreakLabel=3FB950" alt="GitHub contribution streak" />
+
+</div>
+
+---
+
+## `connect`
+
+Interested in AI/ML, collaborative projects, hackathons and opportunities to build impactful technology.
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/Explore_My_Repositories-181717?style=for-the-badge&logo=github)](https://github.com/drax369?tab=repositories)
+[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/dhanush-madival-2286aa3b5/)
+
+**"Stay curious. Keep building. Make it count."**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3FB950,100:A371F7&height=100&section=footer" width="100%" alt="Footer decoration" />
+
+</div>
