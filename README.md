@@ -1,52 +1,46 @@
  <div align="center">
 
-  <img src="https://raw.githubusercontent.com/drax369/drax369/main/drax369-banner.png" alt="DRAX369 — AI/ML Engineer, Builder, Innovator" width="100%" />
+<img src="https://raw.githubusercontent.com/drax369/drax369/main/drax369-banner.png" alt="DRAX369 — AI/ML Engineer, Builder, Innovator" width="100%" />
 
-  <br/>
+<br/>
 
-  # DRAX369
+# DRAX369
 
-  ### AI/ML Engineer · Developer · Builder
+### AI/ML Engineer · Developer · Builder
 
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=3FB950&center=true&vCenter=true&width=650&lines=Building+intelligent+systems;Turning+ideas+into+working+products;Exploring+AI%2C+ML+%26+Computer+Vision;Learning+by+building+and+experimenting" alt="Typing introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=3FB950&center=true&vCenter=true&width=650&lines=Building+intelligent+systems;Turning+ideas+into+working+products;Exploring+AI%2C+ML+%26+Computer+Vision;Learning+by+building+and+experimenting" alt="Typing introduction" />
 
-  [![GitHub](https://img.shields.io/badge/GitHub-DRAX369-161B22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/drax369)
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/dhanush-madival-2286aa3b5/)
-  [![Profile Views](https://komarev.com/ghpvc/?username=drax369&style=for-the-badge&color=3FB950)](https://github.com/drax369)
+[![GitHub](https://img.shields.io/badge/GitHub-DRAX369-161B22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/drax369)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/dhanush-madival-2286aa3b5/)
+[![Profile Views](https://komarev.com/ghpvc/?username=drax369&style=for-the-badge&color=3FB950)](https://github.com/drax369)
 
 </div>
 
 ---
 
 <table>
-  <tr>
-    <td width="38%" align="center" valign="middle">
-
-      <img src="./drax369-portrait.png" alt="DRAX369 ASCII portrait" width="100%" />
-
-    </td>
-    <td width="62%" valign="middle">
-
-      ### `DRAX369@github`
-
-      ```yaml
-      Name:       Dhanush Madival
-      Alias:      DRAX369
-      Role:       AI/ML Student & Developer
-      College:    BMSIT, Bengaluru
-      Year:       3rd Year
-      Focus:
-        - Artificial Intelligence
-        - Machine Learning
-        - Computer Vision
-        - NLP & LLM Applications
-      Currently:  Building intelligent systems
-      ```
-
-      **Building ideas into intelligent applications.**
-
-    </td>
-  </tr>
+<tr>
+<td width="42%" align="center" valign="middle">
+<img src="https://raw.githubusercontent.com/drax369/drax369/main/drax369-portrait.png" alt="DRAX369 ASCII portrait" width="100%" />
+</td>
+<td width="58%" valign="middle">
+<h3><code>DRAX369@github</code></h3>
+<pre>
+Name:       Dhanush Madival
+Alias:      DRAX369
+Role:       AI/ML Student & Developer
+College:    BMSIT, Bengaluru
+Year:       3rd Year
+Focus:
+  - Artificial Intelligence
+  - Machine Learning
+  - Computer Vision
+  - NLP & LLM Applications
+Currently:  Building intelligent systems
+</pre>
+<p><strong>Building ideas into intelligent applications.</strong></p>
+</td>
+</tr>
 </table>
 
 ---
@@ -147,13 +141,13 @@ A machine learning application that classifies PowerPoint presentations using a 
 
 <div align="center">
 
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=drax369&show_icons=true&hide_border=true&bg_color=0D1117&title_color=3FB950&icon_color=A371F7&text_color=E6EDF3&rank_icon=github" alt="GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=drax369&show_icons=true&hide_border=true&bg_color=0D1117&title_color=3FB950&icon_color=A371F7&text_color=E6EDF3&rank_icon=github" alt="GitHub statistics" />
 
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=drax369&layout=compact&hide_border=true&bg_color=0D1117&title_color=3FB950&text_color=E6EDF3" alt="Most used languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=drax369&layout=compact&hide_border=true&bg_color=0D1117&title_color=3FB950&text_color=E6EDF3" alt="Most used languages" />
 
-  <br/>
+<br/>
 
-  <img src="https://streak-stats.demolab.com?user=drax369&theme=github-dark-blue&hide_border=true&background=0D1117&ring=3FB950&fire=A371F7&currStreakLabel=3FB950" alt="GitHub contribution streak" />
+<img src="https://streak-stats.demolab.com?user=drax369&theme=github-dark-blue&hide_border=true&background=0D1117&ring=3FB950&fire=A371F7&currStreakLabel=3FB950" alt="GitHub contribution streak" />
 
 </div>
 
@@ -165,11 +159,11 @@ Interested in AI/ML, collaborative projects, hackathons and opportunities to bui
 
 <div align="center">
 
-  [![GitHub](https://img.shields.io/badge/Explore_My_Repositories-181717?style=for-the-badge&logo=github)](https://github.com/drax369?tab=repositories)
-  [![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/dhanush-madival-2286aa3b5/)
+[![GitHub](https://img.shields.io/badge/Explore_My_Repositories-181717?style=for-the-badge&logo=github)](https://github.com/drax369?tab=repositories)
+[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/dhanush-madival-2286aa3b5/)
 
-  **"Stay curious. Keep building. Make it count."**
+**"Stay curious. Keep building. Make it count."**
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3FB950,100:A371F7&height=100&section=footer" width="100%" alt="Footer decoration" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3FB950,100:A371F7&height=100&section=footer" width="100%" alt="Footer decoration" />
 
 </div>
