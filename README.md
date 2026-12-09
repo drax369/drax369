@@ -20,7 +20,7 @@
 <img src="https://raw.githubusercontent.com/drax369/drax369/main/assets/section-divider.svg" alt="Emerald and violet section divider" width="100%" />
 </div>
 
-<table>
+<table width="100%">
 <tr>
 <td width="42%" align="center" valign="middle">
 <img src="https://raw.githubusercontent.com/drax369/drax369/main/drax369-portrait.png" alt="DRAX369 ASCII portrait" width="100%" />
@@ -55,7 +55,12 @@ Currently:  Building intelligent systems
 <img src="https://raw.githubusercontent.com/drax369/drax369/main/assets/section-divider.svg" alt="Emerald and violet section divider" width="100%" />
 </div>
 
-## `01 / WHOAMI`
+<table width="100%" border="1" bordercolor="#3FB950" cellpadding="16" bgcolor="#161B22">
+<tr>
+<td>
+
+<h2><font color="#3FB950">01 / WHOAMI</font></h2>
+<p><font color="#A371F7">━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━</font></p>
 
 I'm **Dhanush Madival**, an undergraduate Artificial Intelligence and Machine Learning engineering student who enjoys building practical software and experimenting with intelligent systems.
 
@@ -66,6 +71,10 @@ I'm **Dhanush Madival**, an undergraduate Artificial Intelligence and Machine Le
 - 🚀 Participating in hackathons and collaborative development.
 
 > **My approach:** Build things that solve real problems. Understand the technology behind them. Keep improving.
+
+</td>
+</tr>
+</table>
 
 <div align="center">
 <img src="https://raw.githubusercontent.com/drax369/drax369/main/assets/section-divider.svg" alt="Emerald and violet section divider" width="100%" />
