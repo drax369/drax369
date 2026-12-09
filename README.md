@@ -1,89 +1,65 @@
  <div align="center">
 
- <div align="center">
-  <img
-    src="https://raw.githubusercontent.com/drax369/drax369/main/drax369-banner.png"
-    alt="DRAX369 — AI/ML Engineer, Builder, Innovator"
-    width="100%"
-  />
-</div>
+  <img src="https://raw.githubusercontent.com/drax369/drax369/main/drax369-banner.png" alt="DRAX369 — AI/ML Engineer, Builder, Innovator" width="100%" />
 
-<br/>
+  <br/>
 
-# DRAX369
+  # DRAX369
 
-### AI/ML Engineer · Developer · Builder
+  ### AI/ML Engineer · Developer · Builder
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=3FB950&center=true&vCenter=true&width=650&lines=Building+intelligent+systems;Turning+ideas+into+working+products;Exploring+AI%2C+ML+%26+Computer+Vision;Learning+by+building+and+experimenting" alt="Typing introduction" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=3FB950&center=true&vCenter=true&width=650&lines=Building+intelligent+systems;Turning+ideas+into+working+products;Exploring+AI%2C+ML+%26+Computer+Vision;Learning+by+building+and+experimenting" alt="Typing introduction" />
 
-[![GitHub](https://img.shields.io/badge/GitHub-DRAX369-161B22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/drax369)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/dhanush-madival-2286aa3b5/)
-[![Profile Views](https://komarev.com/ghpvc/?username=drax369&style=for-the-badge&color=3FB950)](https://github.com/drax369)
+  [![GitHub](https://img.shields.io/badge/GitHub-DRAX369-161B22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/drax369)
+  [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/dhanush-madival-2286aa3b5/)
+  [![Profile Views](https://komarev.com/ghpvc/?username=drax369&style=for-the-badge&color=3FB950)](https://github.com/drax369)
 
 </div>
 
+---
 
 <table>
-<tr>
-<td width="38%" align="center">
+  <tr>
+    <td width="38%" align="center" valign="middle">
 
-```text
-       .----.
-      / .--. \
-     / /    \ \
-    | | DRAX | |
-    | | 369  | |
-     \ \    / /
-      '----'
-    /  /  \  \
-   /__/    \__\
-```
+      <img src="./drax369-portrait.png" alt="DRAX369 ASCII portrait" width="100%" />
 
-</td>
-<td width="62%">
+    </td>
+    <td width="62%" valign="middle">
 
-### `DRAX369@github`
+      ### `DRAX369@github`
 
-```yaml
-Name:       Dhanush Madival
-Alias:      DRAX369
-Role:       AI/ML Student & Developer
-College:    BMSIT, Bengaluru
-Year:       3rd Year
-Focus:
-  - Artificial Intelligence
-  - Machine Learning
-  - Computer Vision
-  - NLP & LLM Applications
-Currently:  Building intelligent systems
-```
+      ```yaml
+      Name:       Dhanush Madival
+      Alias:      DRAX369
+      Role:       AI/ML Student & Developer
+      College:    BMSIT, Bengaluru
+      Year:       3rd Year
+      Focus:
+        - Artificial Intelligence
+        - Machine Learning
+        - Computer Vision
+        - NLP & LLM Applications
+      Currently:  Building intelligent systems
+      ```
 
-</td>
-</tr>
+      **Building ideas into intelligent applications.**
+
+    </td>
+  </tr>
 </table>
 
-<br/>
-
-<div align="center">
-  <img
-    src="./drax369-portrait.png"
-    alt="DRAX369 ASCII portrait"
-    width="420"
-  />
-</div>
-
-<br/>
 ---
 
 ## `whoami`
 
-I'm **Dhanush Madival**, an undergraduate AI & Machine Learning engineering student who enjoys building practical software and experimenting with intelligent systems.
+I'm **Dhanush Madival**, an undergraduate Artificial Intelligence and Machine Learning engineering student who enjoys building practical software and experimenting with intelligent systems.
 
 - 🎓 B.E. in Artificial Intelligence & Machine Learning — BMSIT, Bengaluru.
 - 🤖 Interested in Machine Learning, Computer Vision, NLP and LLM applications.
 - 🛠️ I enjoy taking ideas from experimentation to working applications.
-- 🧠 Currently exploring AI-powered systems, document intelligence and applied computer vision.
-- 🚀 Always learning, building and participating in hackathons.
+- 🧠 Exploring AI-powered systems, document intelligence and applied computer vision.
+- 🚀 Participating in hackathons and collaborative development.
 
 > **My approach:** Build things that solve real problems. Understand the technology behind them. Keep improving.
 
@@ -105,7 +81,7 @@ I'm **Dhanush Madival**, an undergraduate AI & Machine Learning engineering stud
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![YOLO](https://img.shields.io/badge/YOLO-111F68?style=flat-square&logo=ultralytics&logoColor=white)
 ![Scikit Learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![OpenAI](https://img.shields.io/badge/LLM_Applications-412991?style=flat-square&logo=openai&logoColor=white)
+![LLM Applications](https://img.shields.io/badge/LLM_Applications-412991?style=flat-square&logo=openai&logoColor=white)
 
 **Development & Tools**
 
@@ -123,6 +99,7 @@ I'm **Dhanush Madival**, an undergraduate AI & Machine Learning engineering stud
 ## `featured_projects`
 
 ### 🔐 [TrustNet 2.0](https://github.com/drax369/TrustNet1.0)
+
 **AI-powered document fraud detection and identity verification**
 
 A document intelligence system combining multiple verification layers to identify suspicious documents and support identity verification.
@@ -130,6 +107,7 @@ A document intelligence system combining multiple verification layers to identif
 `FastAPI` `PyTorch` `GraphSAGE` `React` `Ollama`
 
 ### 🌐 [AI MisInfo Detector](https://github.com/drax369/AI-MisInfo-Detector)
+
 **Multilingual misinformation detection and claim verification**
 
 An AI-powered claim verification project combining language understanding and web research, with support for 10 Indian languages.
@@ -137,6 +115,7 @@ An AI-powered claim verification project combining language understanding and we
 `Gemini` `SerpAPI` `MongoDB` `React` `Node.js`
 
 ### ☀️ [SolarPanelProject](https://github.com/drax369/SolarPanelProject)
+
 **Computer vision for rooftop solar detection**
 
 An object-detection project exploring rooftop solar identification, area estimation and suitability screening.
@@ -144,6 +123,7 @@ An object-detection project exploring rooftop solar identification, area estimat
 `Python` `YOLOv8` `Computer Vision`
 
 ### 🎞️ [AutoDeck AI](https://github.com/drax369/autodeck-ai)
+
 **Machine learning-powered presentation classification**
 
 A machine learning application that classifies PowerPoint presentations using a trained classification model.
@@ -154,15 +134,26 @@ A machine learning application that classifies PowerPoint presentations using a 
 
 ---
 
+## `experience_and_achievements`
+
+- **AI/ML Intern — Cynaris Solutions** · November 2026
+- **Amazon ML Summer School 2026** · Qualified for the test
+- **Hackathons** · Participated in approximately 15 hackathons, with multiple top-10 finishes
+- **Epoch Society** · Core Design Team
+
+---
+
 ## `github_activity`
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=drax369&show_icons=true&hide_border=true&bg_color=0D1117&title_color=3FB950&icon_color=A371F7&text_color=E6EDF3&rank_icon=github" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=drax369&show_icons=true&hide_border=true&bg_color=0D1117&title_color=3FB950&icon_color=A371F7&text_color=E6EDF3&rank_icon=github" alt="GitHub statistics" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=drax369&layout=compact&hide_border=true&bg_color=0D1117&title_color=3FB950&text_color=E6EDF3" alt="Most used languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=drax369&layout=compact&hide_border=true&bg_color=0D1117&title_color=3FB950&text_color=E6EDF3" alt="Most used languages" />
 
-<img src="https://streak-stats.demolab.com?user=drax369&theme=github-dark-blue&hide_border=true&background=0D1117&ring=3FB950&fire=A371F7&currStreakLabel=3FB950" alt="GitHub contribution streak" />
+  <br/>
+
+  <img src="https://streak-stats.demolab.com?user=drax369&theme=github-dark-blue&hide_border=true&background=0D1117&ring=3FB950&fire=A371F7&currStreakLabel=3FB950" alt="GitHub contribution streak" />
 
 </div>
 
@@ -174,11 +165,11 @@ Interested in AI/ML, collaborative projects, hackathons and opportunities to bui
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/Explore_My_Repositories-181717?style=for-the-badge&logo=github)](https://github.com/drax369?tab=repositories)
-[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/dhanush-madival-2286aa3b5/)
+  [![GitHub](https://img.shields.io/badge/Explore_My_Repositories-181717?style=for-the-badge&logo=github)](https://github.com/drax369?tab=repositories)
+  [![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/dhanush-madival-2286aa3b5/)
 
-**"Stay curious. Keep building. Make it count."**
+  **"Stay curious. Keep building. Make it count."**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3FB950,100:A371F7&height=100&section=footer" width="100%" alt="Footer decoration" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3FB950,100:A371F7&height=100&section=footer" width="100%" alt="Footer decoration" />
 
 </div>
