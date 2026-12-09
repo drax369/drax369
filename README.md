@@ -1,5 +1,15 @@
  <div align="center">
 
+ <div align="center">
+  <img
+    src="https://raw.githubusercontent.com/drax369/drax369/main/drax369-banner.png"
+    alt="DRAX369 — AI/ML Engineer, Builder, Innovator"
+    width="100%"
+  />
+</div>
+
+<br/>
+
 # DRAX369
 
 ### AI/ML Engineer · Developer · Builder
