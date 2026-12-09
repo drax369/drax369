@@ -62,7 +62,17 @@ Currently:  Building intelligent systems
 </tr>
 </table>
 
+<br/>
 
+<div align="center">
+  <img
+    src="./drax369-portrait.png"
+    alt="DRAX369 ASCII portrait"
+    width="420"
+  />
+</div>
+
+<br/>
 ---
 
 ## `whoami`
