@@ -153,6 +153,16 @@ A machine learning application that classifies PowerPoint presentations using a 
 
 ---
 
+## `contribution_activity`
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/drax369/drax369/output/github-contribution-grid-snake-dark.svg" alt="Animated GitHub contribution snake" width="100%" />
+
+</div>
+
+---
+
 ## `connect`
 
 Interested in AI/ML, collaborative projects, hackathons and opportunities to build impactful technology.
