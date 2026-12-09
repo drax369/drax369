@@ -55,26 +55,9 @@ Currently:  Building intelligent systems
 <img src="https://raw.githubusercontent.com/drax369/drax369/main/assets/section-divider.svg" alt="Emerald and violet section divider" width="100%" />
 </div>
 
-<table width="100%" border="1" bordercolor="#3FB950" cellpadding="16" bgcolor="#161B22">
-<tr>
-<td>
-
-<h2><font color="#3FB950">01 / WHOAMI</font></h2>
-<p><font color="#A371F7">━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━</font></p>
-
-I'm **Dhanush Madival**, an undergraduate Artificial Intelligence and Machine Learning engineering student who enjoys building practical software and experimenting with intelligent systems.
-
-- 🎓 B.E. in Artificial Intelligence & Machine Learning — BMSIT, Bengaluru.
-- 🤖 Interested in Machine Learning, Computer Vision, NLP and LLM applications.
-- 🛠️ I enjoy taking ideas from experimentation to working applications.
-- 🧠 Exploring AI-powered systems, document intelligence and applied computer vision.
-- 🚀 Participating in hackathons and collaborative development.
-
-> **My approach:** Build things that solve real problems. Understand the technology behind them. Keep improving.
-
-</td>
-</tr>
-</table>
+<div align="center">
+<img src="https://raw.githubusercontent.com/drax369/drax369/main/assets/whoami-panel.svg" alt="DRAX369 — Who Am I" width="100%" />
+</div>
 
 <div align="center">
 <img src="https://raw.githubusercontent.com/drax369/drax369/main/assets/section-divider.svg" alt="Emerald and violet section divider" width="100%" />
