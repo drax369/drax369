@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+  <title id="title">DRAX369 — Who Am I</title>
+  <desc id="desc">A dark technology profile panel with emerald and violet accents describing Dhanush Madival and his AI and machine learning interests.</desc>
+  <defs>
+    <linearGradient id="border" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3FB950"/>
+      <stop offset="0.52" stop-color="#58A6FF"/>
+      <stop offset="1" stop-color="#A371F7"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3FB950" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#A371F7" stop-opacity=".10"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3FB950"/>
+      <stop offset="1" stop-color="#A371F7"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#8B949E" stroke-opacity=".07" stroke-width="1"/>
+    </pattern>
+    <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect x="12" y="12" width="1176" height="496" rx="24" fill="#0D1117" stroke="url(#border)" stroke-width="2.5"/>
+  <rect x="14" y="14" width="1172" height="492" rx="22" fill="url(#grid)"/>
+  <path d="M36 14H1164" stroke="url(#accent)" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="56" cy="54" r="6" fill="#3FB950" filter="url(#softGlow)"/>
+  <circle cx="78" cy="54" r="6" fill="#D29922"/>
+  <circle cx="100" cy="54" r="6" fill="#A371F7"/>
+  <text x="1144" y="60" text-anchor="end" fill="#8B949E" font-family="monospace" font-size="15" letter-spacing="2">PROFILE / 001</text>
+
+  <rect x="48" y="94" width="1104" height="1" fill="#30363D"/>
+  <rect x="48" y="118" width="8" height="34" rx="4" fill="url(#accent)"/>
+  <text x="76" y="145" fill="#E6EDF3" font-family="monospace" font-size="30" font-weight="700" letter-spacing="2">01 / WHOAMI</text>
+  <text x="1148" y="142" text-anchor="end" fill="#3FB950" font-family="monospace" font-size="14" letter-spacing="2">IDENTITY &amp; FOCUS</text>
+
+  <text x="62" y="220" fill="#E6EDF3" font-family="Arial, Helvetica, sans-serif" font-size="43" font-weight="700">Dhanush Madival</text>
+  <text x="64" y="258" fill="#A371F7" font-family="monospace" font-size="19" letter-spacing="1.5">DRAX369  /  AI &amp; MACHINE LEARNING</text>
+  <text x="64" y="310" fill="#C9D1D9" font-family="Arial, Helvetica, sans-serif" font-size="19">I build practical software and explore intelligent systems,</text>
+  <text x="64" y="340" fill="#C9D1D9" font-family="Arial, Helvetica, sans-serif" font-size="19">turning ideas into working applications through experimentation.</text>
+
+  <rect x="64" y="382" width="1072" height="1" fill="#30363D"/>
+  <g font-family="monospace" font-size="16">
+    <rect x="64" y="405" width="248" height="54" rx="10" fill="url(#glow)" stroke="#3FB950" stroke-opacity=".7"/>
+    <text x="82" y="438" fill="#3FB950">01</text><text x="116" y="438" fill="#E6EDF3">BMSIT · BENGALURU</text>
+    <rect x="330" y="405" width="248" height="54" rx="10" fill="url(#glow)" stroke="#A371F7" stroke-opacity=".7"/>
+    <text x="348" y="438" fill="#A371F7">02</text><text x="382" y="438" fill="#E6EDF3">COMPUTER VISION</text>
+    <rect x="596" y="405" width="248" height="54" rx="10" fill="url(#glow)" stroke="#3FB950" stroke-opacity=".7"/>
+    <text x="614" y="438" fill="#3FB950">03</text><text x="648" y="438" fill="#E6EDF3">NLP &amp; LLMs</text>
+    <rect x="862" y="405" width="274" height="54" rx="10" fill="url(#glow)" stroke="#A371F7" stroke-opacity=".7"/>
+    <text x="880" y="438" fill="#A371F7">04</text><text x="914" y="438" fill="#E6EDF3">APPLIED AI / ML</text>
+  </g>
+  <text x="64" y="484" fill="#8B949E" font-family="monospace" font-size="12" letter-spacing="2">BUILD · EXPERIMENT · ITERATE</text>
+  <text x="1136" y="484" text-anchor="end" fill="#8B949E" font-family="monospace" font-size="12" letter-spacing="2">OBSIDIAN AI / EMERALD × VIOLET</text>
+</svg>
