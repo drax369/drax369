@@ -24,21 +24,27 @@
 <img src="https://raw.githubusercontent.com/drax369/drax369/main/drax369-portrait.png" alt="DRAX369 ASCII portrait" width="100%" />
 </td>
 <td width="58%" valign="middle">
+
 <h3><code>DRAX369@github</code></h3>
+
 <pre>
 Name:       Dhanush Madival
 Alias:      DRAX369
 Role:       AI/ML Student & Developer
 College:    BMSIT, Bengaluru
 Year:       3rd Year
+
 Focus:
   - Artificial Intelligence
   - Machine Learning
   - Computer Vision
   - NLP & LLM Applications
+
 Currently:  Building intelligent systems
 </pre>
+
 <p><strong>Building ideas into intelligent applications.</strong></p>
+
 </td>
 </tr>
 </table>
@@ -141,9 +147,9 @@ A machine learning application that classifies PowerPoint presentations using a 
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=drax369&show_icons=true&hide_border=true&bg_color=0D1117&title_color=3FB950&icon_color=A371F7&text_color=E6EDF3&rank_icon=github" alt="GitHub statistics" />
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=drax369&show_icons=true&hide_border=true&bg_color=0D1117&title_color=3FB950&icon_color=A371F7&text_color=E6EDF3&rank_icon=github" alt="GitHub statistics" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=drax369&layout=compact&hide_border=true&bg_color=0D1117&title_color=3FB950&text_color=E6EDF3" alt="Most used languages" />
+<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=drax369&layout=compact&hide_border=true&bg_color=0D1117&title_color=3FB950&text_color=E6EDF3" alt="Most used languages" />
 
 <br/>
 
