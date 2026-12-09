@@ -16,7 +16,9 @@
 
 </div>
 
----
+<div align="center">
+<img src="https://raw.githubusercontent.com/drax369/drax369/main/assets/section-divider.svg" alt="Emerald and violet section divider" width="100%" />
+</div>
 
 <table>
 <tr>
@@ -49,9 +51,11 @@ Currently:  Building intelligent systems
 </tr>
 </table>
 
----
+<div align="center">
+<img src="https://raw.githubusercontent.com/drax369/drax369/main/assets/section-divider.svg" alt="Emerald and violet section divider" width="100%" />
+</div>
 
-## `whoami`
+## `01 / WHOAMI`
 
 I'm **Dhanush Madival**, an undergraduate Artificial Intelligence and Machine Learning engineering student who enjoys building practical software and experimenting with intelligent systems.
 
@@ -63,15 +67,17 @@ I'm **Dhanush Madival**, an undergraduate Artificial Intelligence and Machine Le
 
 > **My approach:** Build things that solve real problems. Understand the technology behind them. Keep improving.
 
----
+<div align="center">
+<img src="https://raw.githubusercontent.com/drax369/drax369/main/assets/section-divider.svg" alt="Emerald and violet section divider" width="100%" />
+</div>
 
-## `tech_stack`
+## `02 / TECH_STACK`
 
 **Languages**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cpp&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
@@ -94,9 +100,11 @@ I'm **Dhanush Madival**, an undergraduate Artificial Intelligence and Machine Le
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
----
+<div align="center">
+<img src="https://raw.githubusercontent.com/drax369/drax369/main/assets/section-divider.svg" alt="Emerald and violet section divider" width="100%" />
+</div>
 
-## `featured_projects`
+## `03 / FEATURED_PROJECTS`
 
 ### 🔐 [TrustNet 2.0](https://github.com/drax369/TrustNet1.0)
 
@@ -132,18 +140,22 @@ A machine learning application that classifies PowerPoint presentations using a 
 
 [🚀 Try AutoDeck AI](https://huggingface.co/spaces/Drax369/autodeck-ai)
 
----
+<div align="center">
+<img src="https://raw.githubusercontent.com/drax369/drax369/main/assets/section-divider.svg" alt="Emerald and violet section divider" width="100%" />
+</div>
 
-## `experience_and_achievements`
+## `04 / EXPERIENCE_AND_ACHIEVEMENTS`
 
 - **AI/ML Intern — Cynaris Solutions** · November 2026
 - **Amazon ML Summer School 2026** · Qualified for the test
 - **Hackathons** · Participated in approximately 15 hackathons, with multiple top-10 finishes
 - **Epoch Society** · Core Design Team
 
----
+<div align="center">
+<img src="https://raw.githubusercontent.com/drax369/drax369/main/assets/section-divider.svg" alt="Emerald and violet section divider" width="100%" />
+</div>
 
-## `github_activity`
+## `05 / GITHUB_ACTIVITY`
 
 <div align="center">
 
@@ -157,9 +169,11 @@ A machine learning application that classifies PowerPoint presentations using a 
 
 </div>
 
----
+<div align="center">
+<img src="https://raw.githubusercontent.com/drax369/drax369/main/assets/section-divider.svg" alt="Emerald and violet section divider" width="100%" />
+</div>
 
-## `contribution_activity`
+## `06 / CONTRIBUTION_ACTIVITY`
 
 <div align="center">
 
@@ -167,9 +181,11 @@ A machine learning application that classifies PowerPoint presentations using a 
 
 </div>
 
----
+<div align="center">
+<img src="https://raw.githubusercontent.com/drax369/drax369/main/assets/section-divider.svg" alt="Emerald and violet section divider" width="100%" />
+</div>
 
-## `connect`
+## `07 / CONNECT`
 
 Interested in AI/ML, collaborative projects, hackathons and opportunities to build impactful technology.
 
