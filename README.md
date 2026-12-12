@@ -87,8 +87,6 @@ I believe in learning by building, experimenting, and continuously improving.
 <img src="https://raw.githubusercontent.com/drax369/drax369/main/assets/section-divider.svg" width="100%" alt="Section divider" />
 </div>
 
-## 03 / TECH STACK
-
 <div align="center">
 
 <img src="https://raw.githubusercontent.com/drax369/drax369/main/assets/tech-stack-panel.svg" width="100%" alt="DRAX369 technology stack" />
@@ -111,7 +109,9 @@ I believe in learning by building, experimenting, and continuously improving.
 <img src="https://raw.githubusercontent.com/drax369/drax369/main/assets/section-divider.svg" width="100%" alt="Section divider" />
 </div>
 
-## 04 / FEATURED PROJECTS
+<div align="center">
+<img src="https://raw.githubusercontent.com/drax369/drax369/main/assets/04-featured-projects.svg" width="100%" alt="04 Featured Projects" />
+</div>
 
 ### 01. TrustNet 2.0 — AI Document Fraud Detection
 
@@ -156,7 +156,9 @@ A computer-vision project using YOLOv8 to detect rooftop solar panels and suppor
 <img src="https://raw.githubusercontent.com/drax369/drax369/main/assets/section-divider.svg" width="100%" alt="Section divider" />
 </div>
 
-## 05 / EXPERIENCE & ACHIEVEMENTS
+<div align="center">
+<img src="https://raw.githubusercontent.com/drax369/drax369/main/assets/05-experience-achievements.svg" width="100%" alt="05 Experience and Achievements" />
+</div>
 
 ### Experience
 
@@ -176,7 +178,9 @@ A computer-vision project using YOLOv8 to detect rooftop solar panels and suppor
 <img src="https://raw.githubusercontent.com/drax369/drax369/main/assets/section-divider.svg" width="100%" alt="Section divider" />
 </div>
 
-## 06 / GITHUB ACTIVITY
+<div align="center">
+<img src="https://raw.githubusercontent.com/drax369/drax369/main/assets/06-github-activity.svg" width="100%" alt="06 GitHub Activity" />
+</div>
 
 <div align="center">
 
@@ -194,7 +198,9 @@ A computer-vision project using YOLOv8 to detect rooftop solar panels and suppor
 <img src="https://raw.githubusercontent.com/drax369/drax369/main/assets/section-divider.svg" width="100%" alt="Section divider" />
 </div>
 
-## 07 / CONTRIBUTION ACTIVITY
+<div align="center">
+<img src="https://raw.githubusercontent.com/drax369/drax369/main/assets/07-contribution-activity.svg" width="100%" alt="07 Contribution Activity" />
+</div>
 
 <div align="center">
 
@@ -206,7 +212,9 @@ A computer-vision project using YOLOv8 to detect rooftop solar panels and suppor
 <img src="https://raw.githubusercontent.com/drax369/drax369/main/assets/section-divider.svg" width="100%" alt="Section divider" />
 </div>
 
-## 08 / CONNECT
+<div align="center">
+<img src="https://raw.githubusercontent.com/drax369/drax369/main/assets/08-connect.svg" width="100%" alt="08 Connect" />
+</div>
 
 <div align="center">
 
