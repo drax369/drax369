@@ -87,13 +87,13 @@ I believe in learning by building, experimenting, and continuously improving.
 <img src="https://raw.githubusercontent.com/drax369/drax369/main/assets/section-divider.svg" width="100%" alt="Section divider" />
 </div>
 
+## 03 / TECH STACK
+
 <div align="center">
 
 <img src="https://raw.githubusercontent.com/drax369/drax369/main/assets/tech-stack-panel.svg" width="100%" alt="DRAX369 technology stack" />
 
-</div>
-
-<div align="center">
+<br/>
 
 **Areas of Interest**
 
